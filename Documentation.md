@@ -1,1 +1,1 @@
-Some text
+This is the Documentation front page!
