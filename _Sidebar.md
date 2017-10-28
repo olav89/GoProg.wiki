@@ -1,3 +1,3 @@
-1. 
-2.
-3.
+[Home](https://github.com/olav89/GoProg/wiki/Home)
+
+[Documentation](https://github.com/olav89/GoProg/wiki/Documentation)
