@@ -1,1 +1,1 @@
-Welcome to the GoProg wiki, we do the documentation in Norwegian.
+Welcome to the GoProg wiki, we do the documentation in English like all rational human beings.
