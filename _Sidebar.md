@@ -4,4 +4,5 @@
 
 - [Godot](https://github.com/olav89/GoProg/wiki/Godot)
   - [Import difficulties](https://github.com/olav89/GoProg/wiki/Import-difficulties)
-- [Logger](https://github.com/olav89/GoProg/wiki/Logger)
+  - [Building Levels](https://github.com/olav89/GoProg/wiki/Building-Levels)
+  - [Logger](https://github.com/olav89/GoProg/wiki/Logger)
