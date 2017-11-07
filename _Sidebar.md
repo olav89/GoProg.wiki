@@ -6,3 +6,4 @@
   - [Import difficulties](https://github.com/olav89/GoProg/wiki/Import-difficulties)
   - [Building Levels](https://github.com/olav89/GoProg/wiki/Building-Levels)
   - [Logger](https://github.com/olav89/GoProg/wiki/Logger)
+  - [Testing](https://github.com/olav89/GoProg/wiki/Testing-(GUT))
