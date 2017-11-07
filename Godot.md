@@ -10,3 +10,4 @@ The game engine [Godot v2.1.4.stable.official](https://godotengine.org/) was sel
 # Challenges etc
 * Lacking developer community
 * Import problems
+* None standard, counterintuitive gui setup
