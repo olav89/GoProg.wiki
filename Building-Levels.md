@@ -36,13 +36,13 @@ You can write functions for your newly created level that will override the func
 func this_is_a_demonstration():
 	get_node("/root/logger").log_debug("Demonstration from defaultenviroment.gd")
 ```
-*Level.gd*:
+*Level1.gd*:
 ```gdscript
 func this_is_a_demonstration():
 	get_node("/root/logger").log_debug("Demonstration from Level1.gd")
 	.this_is_a_demonstration()
 ```
-Calling this function in *Level.gd* will produce the output:
+Calling this function in *Level1.gd* will produce the output:
 ```gdscript
 DEBUG:Demonstration from Level1.gd
 DEBUG:Demonstration from defaultenviroment.gd
