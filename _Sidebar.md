@@ -10,3 +10,4 @@
   - [Building Levels](https://github.com/olav89/GoProg/wiki/Building-Levels)
   - [Logger](https://github.com/olav89/GoProg/wiki/Logger)
   - [Testing](https://github.com/olav89/GoProg/wiki/Testing-(GUT))
+  - [Issues with GitHub](https://github.com/olav89/GoProg/wiki/Issues-with-GitHub)
