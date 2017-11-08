@@ -1,6 +1,9 @@
 [Home](https://github.com/olav89/GoProg/wiki/Home)
 
-[Documentation](https://github.com/olav89/GoProg/wiki/Documentation)
+- [Documentation](https://github.com/olav89/GoProg/wiki/Documentation)
+  - [Vision](https://github.com/olav89/GoProg/wiki/Vision)
+ 
+
 
 - [Godot](https://github.com/olav89/GoProg/wiki/Godot)
   - [Import difficulties](https://github.com/olav89/GoProg/wiki/Import-difficulties)
