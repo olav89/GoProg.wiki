@@ -17,4 +17,4 @@ These were all rewritten after adding a resource:
  +[ext_resource path="res://assets/menu/settingsmenu.tscn" type="PackedScene" id=9]
 ```
 
-This handling of id's makes merging messy at times (the id's are all used 1 or more places), and there is discussion in the community about changes to this system.
+This handling of id's makes merging messy at times (the id's are all used 1 or more places), and there is discussion in the community about changes to this system. See [this](https://github.com/godotengine/godot/issues/6527) issue.
