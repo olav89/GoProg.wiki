@@ -22,7 +22,7 @@ The main body of users will be studens starting to learn programming at a basic 
 
 ## Project Solution
 
-The game is made in the open source Godot Engine, version 2.4. Models and meshes are made in Blender, the free and open source 3D creation suite.
+The game is made in the open source Godot Engine, version 2.1.4. Models and meshes are made in Blender, the free and open source 3D creation suite.
 
 ## Major features
 
