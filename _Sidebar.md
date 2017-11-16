@@ -11,4 +11,4 @@
   - [Logger](https://github.com/olav89/GoProg/wiki/Logger)
   - [Testing](https://github.com/olav89/GoProg/wiki/Testing-(GUT))
   - [Issues with Godot and VCS](https://github.com/olav89/GoProg/wiki/Godot-issues-with-VCS)
-  - [Ingame Editor](https://github.com/olav89/GoProg/wiki/Ingame-Editor)
+  - [Executing Code](https://github.com/olav89/GoProg/wiki/Executing-Code)
