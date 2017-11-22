@@ -1,40 +1,60 @@
 # Setup
-The ingame editor is a [TextEdit](http://docs.godotengine.org/en/stable/classes/class_textedit.html) node which allows players to write code of their own, and edit code already placed in it.
+The ingame editor is a [TextEdit](http://docs.godotengine.org/en/stable/classes/class_textedit.html) node which allows players to write code of their own, and edit code already placed in it. Several help buttons are placed in a grid besides the editor, and clicking a button provides the player with information about useable functions.
 
-Several help buttons are placed in a grid besides the editor, and clicking a button provides the player with a popup describing function usage.
+There are two ways to attempt activating the editor code: pressing F or using the *Execute* button in the PC screen. Both these options sends a signal to all members of `execute_code_group` (which in most cases will only be the level-script)
 
-The player presses a key to activate the code, which then sends a signal to all members of `execute_code_group`.
+Several scripts are working to execute the code:
+* *assets/levels_assets/defaultenvironment.gd* - inherited by each level
+* *assets/execute/execute.gd* - loaded by AutoLoad (global script)
+* and any scripts belonging to objects used in the code execution
+
+From here on these scripts will be referenced by *level node*, *execute node* and *object node* respectively.
 
 # Scripting
 
-## Basic process
-1. The player presses the key to activate his or her code
-2. `execute_code()` is called in all members of `execute_code_group`
+## Level node
+When signaling a group in Godot you call on a function belonging to members of the group, for executing code the function is named `execute_code()` and does the following:
+1. Get all the editor text lines in an array
+2. Send the array to the execute node function `make_executable()` and save the returned script
+3. Finally call the function `run_script()`
 
-In most cases the only member of the group is `defaultenvironment.tscn` which does the following when `execute_code()` is called:
-1. The `PCScreen` scene provides all the code from the editor
-2. `make_func_names()` finds functions the player has written and saves the names for later matching
-3. `match_code()` is ran on each line of code to match it to known code (functions, variables, if-sentences, ..). If a match is made, paths and yields are added to make the code executable.
-4. `make_function()` is ran to separate the players functions from the rest of the code, which is put in the function `eval()`
-5. `run_script()` creates a child node, adds the script to it and runs the `eval()` function.
+`run_script()` creates a child node of the level node, attaches the script to the child node and then runs the function `eval()`. Note: the `eval()` function is not a built in evaluation function, but a function made to hold most of the code written by players.
 
-## Paths and yielding
-The custom functions that players will use are kept in `defaultenvironment.gd`, so when called by the player the code must have its path modified. This is done in the `match_code()` function:
-```gdscript
-line.replace("invert_gravity", "%s.invert_gravity" % parent)
-```
-Some functions have effects that takes time to finish, for example moving a crate in a direction, and we don't want the next line of code to execute until the function effect has ended. [Yielding](http://docs.godotengine.org/en/stable/learning/scripting/gdscript/gdscript_basics.html#coroutines) allows us to pause the script until a certain signal is emitted. Yields are also added in the `match_code()` function:
-```gdscript
-"yield(%s, \"gravity_finished\") \n" % parent
-```
+### Custom functions
+To make things easy for the players they are given custom functions to use without worrying too much about how they work. These custom functions are placed in the *defaultenvironment.gd* script and calls other functions with proper pathing and input.
+
+## Execute node
+The *execute node* does several things to make the player script executable:
+1. Find all function names in the script for later matching
+2. Try to find matches for each line of code. This can be variables, functions, loops, conditionals, custom functions and more! 
+3. Add paths and yields (explained below) where required
+4. Construct functions where player-made functions are left alone and everything else is put inside `func eval()`
+5. Return the prepared script
+
+There is also a simple functionality for checking for errors which returns the line numbers of unmatched lines of code.
+
+### Custom functions
+The custom functions that players will use are kept in the *level node*, the parent node of the node that runs the script. Hence all custom function calls must be edited to call the parent.
+
+Some functions have effects that takes time to finish, for example moving a crate in a direction, and we don't want the next line of code to execute until the function effect has ended. [Yielding](http://docs.godotengine.org/en/stable/learning/scripting/gdscript/gdscript_basics.html#coroutines) allows us to pause the script until a certain signal is emitted.
+
+Yielding can be done as easily as defining `signal some_signal` in the script of whatever object is being manipulated, and then call `emit_signal("some_signal")` when the manipulation is done.
+
 As an example the output when the player types `invert_gravity_room()` in the editor is:
 ```gdscript
 get_parent().invert_gravity_room()
-yield(get_parent(), "gravity_finished") 
+yield(get_parent(), "gravity_finished")
 ```
-## Matching and error checking
-Matching is done in a simple manner with the function `match()` from [String](http://docs.godotengine.org/en/stable/classes/class_string.html#class-string-match)
-
-While not as powerful as [regular expressions](http://docs.godotengine.org/en/stable/classes/class_regex.html) it works well enough in identifying different types of code. Regular expressions (or a parser) would on the other hand make error-checking and feedback to the player easier.
-
-The function `match_code()` also has an optional parameter so one can check if code is matched. `fix_code()` triggers when the player presses the *Build* button, and if there are unmatched lines of code the player is notified of this in the area below the editor.
+To set up custom functions simply edit a variable in the *execute node* script:
+```gdscript
+var custom_functions = [
+[
+	["*invert_gravity_room()*","*invert_gravity_player()*"],
+	["invert_gravity", "%s.invert_gravity" % parent],
+	["yield(%s, \"gravity_finished\")" % parent]
+],
+...
+```
+* The first array contains the different possible matches for a custom function (in this case we are checking for two functions at a time). Matching is done by [`match()`](http://docs.godotengine.org/en/stable/classes/class_string.html#class-string-match)
+* The second array contains two strings that is used as input for the function [`replace()`](http://docs.godotengine.org/en/stable/classes/class_string.html#class-string-replace)
+* The third array contains one string, which is the yield that must be added for some functions
