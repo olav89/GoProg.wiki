@@ -1,7 +1,7 @@
 # Setup
 The ingame editor is a [TextEdit](http://docs.godotengine.org/en/stable/classes/class_textedit.html) node which allows players to write code of their own, and edit code already placed in it. Several help buttons are placed in a grid besides the editor, and clicking a button provides the player with information about useable functions.
 
-There are two ways to attempt activating the editor code: pressing F or using the *Execute* button in the PC screen. Both these options sends a signal to all members of `execute_code_group` (which in most cases will only be the level-script)
+There are two ways to attempt activating the editor code: pressing F or using the *Execute* button in the PC screen. Both these options calls *assets/execute/execute.gd* which will start the execution (if the cooldown on execution has run out).
 
 Several scripts are working to execute the code:
 * *assets/levels_assets/defaultenvironment.gd* - inherited by each level
@@ -21,7 +21,7 @@ When signaling a group in Godot you call on a function belonging to members of t
 `run_script()` creates a child node of the level node, attaches the script to the child node and then runs the function `eval()`. Note: the `eval()` function is not a built in evaluation function, but a function made to hold most of the code written by players.
 
 ### Custom functions
-To make things easy for the players they are given custom functions to use without worrying too much about how they work. These custom functions are placed in the *defaultenvironment.gd* script and calls other functions with proper pathing and input.
+To make things easy for the players they are given custom functions to use without worrying too much about how they work. These custom functions are placed in the *defaultenvironment.gd* script.
 
 ## Execute node
 The *execute node* does several things to make the player script executable:
