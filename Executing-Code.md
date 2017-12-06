@@ -8,6 +8,9 @@ Several scripts are working to execute the code:
 * *assets/execute/execute.gd* - loaded by AutoLoad (global script)
 * and any scripts belonging to objects used in the code execution
 
+The basic process of executing code is illustrated by this diagram:
+![code-execution](https://github.com/olav89/GoProg/blob/master/doc/code-execution.bmp)
+
 From here on these scripts will be referenced by *level node*, *execute node* and *object node* respectively.
 
 # Scripting
