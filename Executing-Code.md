@@ -25,6 +25,14 @@ When signaling a group in Godot you call on a function belonging to members of t
 
 ### Custom functions
 To make things easy for the players they are given custom functions to use without worrying too much about how they work. These custom functions are placed in the *defaultenvironment.gd* script.
+Example:
+```gdscript
+func move_crate_left(dist=0):
+	if PATH_CRATE == null:
+		get_node("/root/logger").log_warning("Attempted to use Crate when not defined in defaultenvironment.gd")
+	else:
+		get_node(PATH_CRATE).set_target(Vector3(0,0,dist))
+```
 
 ## Execute node
 The *execute node* does several things to make the player script executable:
