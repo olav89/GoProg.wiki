@@ -15,5 +15,6 @@ Certain scripts are loaded with [AutoLoad](http://docs.godotengine.org/en/stable
 * [Logger](https://github.com/olav89/GoProg/wiki/Logger) - provides logging functionality
 * [Execute](https://github.com/olav89/GoProg/wiki/Executing-Code) - functionality for execution of player code
 
-
+# Testing
+[Testing](https://github.com/olav89/GoProg/wiki/Testing-(GUT)) details how testing was done.
 
