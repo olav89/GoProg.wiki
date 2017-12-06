@@ -1,3 +1,7 @@
+# Overview
+The following diagram illustrates how levels are organized, script inheritance and global scripts.
+![overview](https://github.com/olav89/GoProg/blob/master/doc/level-structure.bmp)
+
 # defaultenvironment and creating levels
 To make level creation quick, simple and minimize repeated code the scene *levels_assets/defaultenvironment.tscn* was made. This scene is added to each new level, and provides the following:
 * [WorldEnvironment](http://docs.godotengine.org/en/stable/classes/class_worldenvironment.html) as a root node, set up to use Ambient Light for the level.
