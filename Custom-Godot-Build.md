@@ -1,0 +1,21 @@
+# Why do a custom build?
+The motivation for making a custom build of Godot was to gain access to the GDScript parser to use it for ingame code-validation. Godot can be compiled with [custom modules](http://docs.godotengine.org/en/stable/development/cpp/custom_modules_in_cpp.html) (or changes to the source code) written in C++. GDScript is a module in the engine, and to bind methods to GDScript a custom build was necessary.
+
+# Compiling
+
+Our custom version of Godot (based from 2.1.4-stable) can be found [here](https://github.com/olav89/godot/tree/bind-parser). 
+
+**IMPORTANT: Make sure you use the branch bind-parser when compiling**
+
+Official documentation for compiling is available [here for X11](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_x11.html) and [here for Windows](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_windows.html)
+
+For compiling on Linux after installing the required dependencies simply open a terminal in the godot folder (cloned/downloaded from GitHub) and run the command
+```bash
+scons platform=x11
+```
+If compiling is successfull you will get an executable version of Godot in the *bin* folder.
+
+## Export Templates
+To compile export templates see [here for X11](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_x11.html#building-export-templates) and [here for Windows](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_windows.html#creating-windows-export-templates)
+
+# Changes to source code
