@@ -9,7 +9,7 @@ Our custom version of Godot (based from 2.1.4-stable) can be found [here](https:
 
 Official documentation for compiling is available [here for X11](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_x11.html) and [here for Windows](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_windows.html)
 
-For compiling in Linux (after installing the required dependencies) simply open a terminal in the *godot* folder (cloned/downloaded from GitHub) and run the command
+For compiling in Linux (after installing the required dependencies), open a terminal in the *godot* folder (cloned/downloaded from GitHub) and run the command:
 ```bash
 scons platform=x11
 ```
@@ -18,7 +18,7 @@ If compiling is successfull you will get an executable version of Godot in the *
 ## Export Templates
 To compile export templates see [here for X11](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_x11.html#building-export-templates) and [here for Windows](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_windows.html#creating-windows-export-templates)
 
-To compile export templates for X11 and Windows (64 bit) in Linux run the commands
+Compiling export templates for X11 and Windows (64 bit) in Linux is done by running the commands:
 ```bash
 scons platform=x11 tools=no target=release bits=64
 scons platform=windows tools=no target=release bits=64
