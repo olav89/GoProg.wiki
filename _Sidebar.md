@@ -4,6 +4,7 @@
   - [Vision](https://github.com/olav89/GoProg/wiki/Vision)
  
 - [Godot](https://github.com/olav89/GoProg/wiki/Godot)
+  - [Custom Build](https://github.com/olav89/GoProg/wiki/Custom-Godot-Build)
   - [Import difficulties](https://github.com/olav89/GoProg/wiki/Import-difficulties)
   - [Issues with Godot and VCS](https://github.com/olav89/GoProg/wiki/Godot-issues-with-VCS)
 
