@@ -1,5 +1,5 @@
 # Why Godot?
-The game engine [Godot v2.1.4.stable.official](https://godotengine.org/) was selected for multiple reasons:
+The game engine [Godot 2.1.4.stable](https://godotengine.org/) was selected for multiple reasons:
 * Designed for efficient game creation
 * Scripting language similar to Python
 * Good cross-platform support
