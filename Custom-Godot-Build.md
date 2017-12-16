@@ -3,7 +3,7 @@ The motivation for making a custom build of Godot was to gain access to the GDSc
 
 # Compiling
 
-Our custom version of Godot (based from 2.1.4-stable) can be found [here](https://github.com/olav89/godot/tree/bind-parser). 
+Our custom version of Godot (based from 2.1.4-stable) can be found [**here**](https://github.com/olav89/godot/tree/bind-parser). 
 
 **IMPORTANT: Make sure you use the branch bind-parser when compiling**
 
