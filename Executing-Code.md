@@ -11,8 +11,6 @@ Several scripts are working to execute the code:
 The basic process of executing code is illustrated by this diagram:
 ![code-execution](https://github.com/olav89/GoProg/blob/master/doc/code-execution.bmp)
 
-From here on these scripts will be referenced by *level node*, *execute node* and *object node* respectively.
-
 # Scripting
 
 ## Level node
@@ -37,12 +35,12 @@ func move_crate_left(dist=0):
 ## Execute node
 The *execute node* does several things to make the player script executable:
 1. Find all function names in the script for later matching
-2. Try to find matches for each line of code. This can be variables, functions, loops, conditionals, custom functions and more! 
-3. Add paths and yields (explained below) where required
+2. Find matches for custom functions.
+3. Add paths and yields (explained below) to custom functions.
 4. Construct functions where player-made functions are left alone and everything else is put inside `func eval()`
 5. Return the prepared script
 
-There is also a simple functionality for checking for errors which returns the line numbers of unmatched lines of code.
+When players want to build their code, and when they execute code, a parser object is created and parses the code to check for errors.
 
 ### Custom functions
 The custom functions that players will use are kept in the *level node*, the parent node of the node that runs the script. Hence all custom function calls must be edited to call the parent.
