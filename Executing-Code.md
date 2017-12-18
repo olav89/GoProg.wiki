@@ -37,7 +37,7 @@ The *execute node* does several things to make the player script executable:
 1. Find all function names in the script for later matching
 2. Find matches for custom functions.
 3. Add paths and yields (explained below) to custom functions.
-4. Construct functions where player-made functions are left alone and everything else is put inside `func eval()`
+4. Construct functions where player-made functions are left alone and everything else is put inside `func eval()`, as well as adding yields and emits for function calls for pacing of the execution.
 5. Return the prepared script
 
 When players want to build their code, and when they execute code, a parser object is created and parses the code to check for errors.
