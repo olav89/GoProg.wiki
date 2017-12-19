@@ -38,7 +38,7 @@ func _exit_tree():
 When using [GUT](https://github.com/bitwes/Gut) to test the project it is very important to load *logger.gd* into the tree (if you don't the errors will crash GUT). When getting a scene/script to test it should be sufficient to use the function *add_child()* to add the node to the tree and AutoLoad should take care of the rest. Example:
 ```gdscript
 var level = load("res://assets/levels/Level1.tscn").instance()
-func setup():
+func prerun_setup():
 	get_tree().get_root().add_child(level)
 	get_node("/root/logger").set_print(false)
 ```
