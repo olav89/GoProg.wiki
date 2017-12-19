@@ -34,12 +34,11 @@ Some variables can be set before running `run_setup()` in the level script:
 * Paths can be set for different assets in the level
 
 # Overriding Functions
-You override the functions in *levels_assets/defaultenvironment.gd* by writing functions with the same name in the level script. Note that you can still call the original function in your script by using a dot (.) in front of the call.
+You can override the functions in *levels_assets/defaultenvironment.gd* by writing functions with the same name in the level script. Note that you can still call the original function in your script by using a dot (.) in front of the call.
 
-Example where extra functionality is added to a function to check if the player has completed the level:
+Example:
 ```gdscript
-func fire_gun(bullets=1):
-	if bullets == 6:
-		won() # level is complete
-	.fire_gun(bullets) # call original function
+func move_crate_left(dist=0):
+	print("This is an example")
+	.move_crate_left(dist)
 ```
