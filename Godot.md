@@ -1,13 +1,12 @@
 # Why Godot?
-The game engine [Godot 2.1.4.stable](https://godotengine.org/) was selected for multiple reasons:
+The game engine [Godot 2.1.4](https://godotengine.org/) was selected for multiple reasons:
 * Designed for efficient game creation
 * Scripting language similar to Python
-* Good cross-platform support
+* Good platform support (X11, Windows, ...)
 * Scene-centered development with a tree-hierarchy
-* Intuitive user interface
 * Decent tutorials and examples for beginners
 
-# Challenges etc
-* Lacking developer community
-* Import problems (se subpoint for more info)
-* Non standard, counterintuitive gui setup
+# Challenges
+* Godot was being prepared for a new release as this project started, so much of the documentation and tutorials found online were outdated.
+* The GUI can be too simplified at times, meaning you do not get access to functionality you need. The scripting language, GDScript, also lacks some functionality.
+  * To add functionality it is possible to modify the C++ code and recompile Godot, but the source code is not documented.
