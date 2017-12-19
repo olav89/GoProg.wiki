@@ -20,7 +20,22 @@ func test_is_pc():
 	assert_true(pc.is_pc(pc.get_node("PC/Keyboard/col")), "Collision with keyboard")
 ```
 ## Logic testing
-In scripts with more complex functions (for example *assets/execute/execute.gd*) tests are written for each function to ensure that things are working as intended.
+In scripts with more complex functions tests are written to test the logic.
+
+The central logic class to test in GoProg is *execute/execute.gd* as it modifies player code to make it executable. Tests for this script should be self-explanatory, but note that the parser comes from the Godot source code itself so its tests are only to ensure that the binding works properly.
 
 # State testing
 When loading an entire level it is possible to simulate a player by calling functions and check that things progress as planned.
+
+State testing is used to test if levels can be completed. This is done by entering code that should complete the level and then checking if the level has been completed. These tests take a long time to run if you have many levels as you have to wait for yields for most custom functions.
+```gdscript
+func test_win():
+        # code that should complete the level
+	var code = """invert_gravity_room()
+angle_cannon(6)
+fire_cannon()"""
+	level.get_node(level.PATH_PC).get_screen().set_editor_text(code) # enter the code into editor
+	get_node("/root/execute").execute_code() # execute code
+	yield(yield_for(8), YIELD) # wait for code to finish executing
+	assert_true(level.is_won()) # check if level has been completed
+```
