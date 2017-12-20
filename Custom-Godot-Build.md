@@ -14,6 +14,7 @@ For compiling in Linux (after installing the required dependencies), open a term
 scons platform=x11
 ```
 * If you get compiler errors check that you are on the correct branch and try [cleaning](https://git-scm.com/docs/git-clean) the directory for files left from other branches.
+* Note: scons has a recent update that means lots of python code gives errors (print requires parentheses) so you might have to roll back to an earlier version of scons(2.4.1)
 * If compiling is successful you will get an executable version of Godot in the *bin* folder.
 
 ## Export Templates
