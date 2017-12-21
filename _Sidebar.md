@@ -2,7 +2,7 @@
 
 - [Documentation](https://github.com/olav89/GoProg/wiki/Documentation)
   - [Vision](https://github.com/olav89/GoProg/wiki/Vision)
-  - [Levels and Design] (https://github.com/olav89/GoProg/wiki/Levels-and-Design)
+  - [Levels and Design](https://github.com/olav89/GoProg/wiki/Levels-and-Design)
  
 - [Godot](https://github.com/olav89/GoProg/wiki/Godot)
   - [Custom Build](https://github.com/olav89/GoProg/wiki/Custom-Godot-Build)
