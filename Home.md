@@ -6,7 +6,7 @@ To run the game you need to either download an executable release of the game, o
 ## Releases
 Releases can be found [here](https://github.com/olav89/GoProg/releases) and contain executable versions of the game.
 
-## Godot (requires compilation)
+## Running in Editor
 1. Clone or download this repository
 2. Compile the custom build of the game engine Godot, which is v2.1.4_stable with a little added functionality. Instructions are found [here](https://github.com/olav89/GoProg/wiki/Custom-Godot-Build).
 3. Run the executable found in the *bin/* folder
