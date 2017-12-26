@@ -30,7 +30,7 @@ func _ready():
 Some variables can be set before running `run_setup()` in the level script:
 * *journal_text* - the text displayed in the journal
 * *editor_text* - the text displayed in editor (default is an empty editor)
-* *help_button_selection* - an array that decides which help buttons are available (corresponding to the order of help buttons in *execute/execute.gd*)
+* `set_help_buttons(["Type 1", "Type 2", ...])` - sets which help buttons are added to the PC Screen (for example Type 1 could be "Cannon")
 * Paths can be set for different assets in the level
 
 # Overriding Functions
