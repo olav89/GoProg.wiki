@@ -42,3 +42,6 @@ func move_crate_left(dist=0):
 	print("This is an example")
 	.move_crate_left(dist)
 ```
+
+# Custom functions
+To learn about custom functions visit [this Wiki page](https://github.com/olav89/GoProg/wiki/Executing-Code)
