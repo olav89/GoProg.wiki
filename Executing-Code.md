@@ -54,7 +54,7 @@ As an example the output when the player types `invert_gravity_room()` in the ed
 get_parent().invert_gravity_room()
 yield(get_parent(), "gravity_finished")
 ```
-To set up custom functions simply edit a variable in the *execute node* script:
+To set up custom functions edit the variable *custom_functions* in *defaultenvironment.gd*:
 ```gdscript
 var custom_functions = [
 [
@@ -67,3 +67,19 @@ var custom_functions = [
 * The first array contains the different possible matches for a custom function (in this case we are checking for two functions at a time). Matching is done by [`match()`](http://docs.godotengine.org/en/stable/classes/class_string.html#class-string-match)
 * The second array contains two strings that is used as input for the function [`replace()`](http://docs.godotengine.org/en/stable/classes/class_string.html#class-string-replace)
 * The third array contains one string, which is the yield that must be added for some functions
+
+### Help Buttons
+To add help buttons access *levels_assets/help_buttons.gd*. This file is not a script file, but has the extension .gd to be visible in Godot.
+
+Format:
+```
+main_title
+<<One line for category button label>>
+main_desc
+<<One line for category description>>
+title
+<<One line for button label>>
+paste
+<<One or more lines of code>>
+<<repeat title and paste for all buttons>>
+```
