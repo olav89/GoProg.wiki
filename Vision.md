@@ -58,3 +58,4 @@ The project is limited by using Godot as it is not as popular as other engines (
 
 ## Non functional Characteristics 
 
+The game is lightweight and does not rely on a high end computer to be played. There are at the momtent no graphics options available for the user at the time. 
