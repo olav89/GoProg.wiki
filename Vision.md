@@ -34,6 +34,7 @@ The game features puzzle solving which require the player to understand basic co
 
 The levels are to be simple but full of objects to manipulate in many ways. The levels are built on a basic template so the player can focus on the puzzle. 
 The design choice is contemporary and tries to place the player in a known environment. 
+Further information about the level Design process may be found under the [level design page]. 
 
 ## Gameplay
 
