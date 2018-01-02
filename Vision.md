@@ -15,7 +15,7 @@ The vision for the project is to create a game for people new to programming in 
 
 GoProg is a game suited for students who want to start learning the basics of programming, or for institutions who want to provide their members a fun platform for learning the basics of programming. It introduces the player to a fun and interesting environment for learning, with a steady increase in difficulty. The game will cover some of the basic areas and concepts of programming in the form of different challenges. This will give the player a hands on problem solving approach to learning. 
 
-Compared to many other similar games GoProg try to give the player a much greater impact on their surroundings in terms of what can be manipulated with code. The coding is not limited to the basic functionalities given the players, so a person skilled in Godot-development is able to manipulate the game as if he was actually editing it in the editor!
+Compared to many other similar games GoProg try to give the player a much greater impact on their surroundings in terms of what can be manipulated with code. The coding is not limited to the basic functionalities given the players as they may also make their own functions. 
 
 
 ## Users
@@ -28,7 +28,7 @@ The game is made in the open source [Godot Engine](https://godotengine.org/), ve
 
 ## Major features
 
-The game features puzzle solving which require the player to understand basic concepts of programming. The player may use different approaches to solve the puzzle and may try to change various aspects of the world around them through a virtual computer interface. 
+The game features puzzle solving which require the player to understand or learn basic concepts of programming. The player may use different approaches to solve the puzzle and may try to change various aspects of the world around them through a virtual computer interface. 
 
 ## Level Enviorment and Design
 
