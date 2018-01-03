@@ -1,0 +1,1 @@
+Sound icons in settings by Smashicons from flaticon.com
