@@ -19,4 +19,18 @@ The objective of this level is for the player to choose how to solve the objecti
 
 The level gives the player a choise of how to solve it. 
 
+# Level 16
+(Level number due to change)
+
+The Objective of this level is to introduce the player to variables, and let them change some variables to 
+move the crate in front of the gun to fire at it. 
+
+This level introduces the player to variables
+
+#Level 17
+(Level number due to change)
+
+The objective of this level is to introduce the player to boolean logic and some true and false variables. The player manipulates these further. 
+
+
 
