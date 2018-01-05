@@ -6,4 +6,4 @@ This is the Documentation front page!
 
 [Credits](https://github.com/olav89/GoProg/wiki/Credits)
 
-[Recomandations for future work] (https://github.com/olav89/GoProg/wiki/Future-Work)
+[Recomandations for future work](https://github.com/olav89/GoProg/wiki/Future-Work)
