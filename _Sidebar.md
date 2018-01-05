@@ -15,4 +15,5 @@
   - [Executing Code](https://github.com/olav89/GoProg/wiki/Executing-Code)
   - [Logger](https://github.com/olav89/GoProg/wiki/Logger)
   - [Testing](https://github.com/olav89/GoProg/wiki/Testing-(GUT))
-  
+
+- [Credits](https://github.com/olav89/GoProg/wiki/Credits)
