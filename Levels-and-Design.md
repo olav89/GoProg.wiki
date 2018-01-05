@@ -26,7 +26,7 @@ The objective of this level is for the player to use variables to enable the gun
 
 # For-loop themed Levels
 
-## Level6 for_1
+## Level 6 for_1
 (lvl number due to change)
 
 The objective of this level is for the player to use a for loop to move the crates in front of the cannon and have them canon fire at them in quick succession. 
@@ -49,12 +49,24 @@ The level gives the player a choise of how to solve it.
 
 ## Level 9 for_4
 
-The objective of this level is 
+The objective of this level is for the player to solve a puzzle and unlock the cannon. The player have to use and understand for loops.
+
 
 # Conditional logic themed levels
 
+## Level 10 ifl_1
+
+The objective of this level is to solve a puzzle using conditonal logic. 
 
 # Other levels
+
+## Level 11 oth_1
+
+This levels is quite the challange
+
+## Level 12 oth_2
+
+An unsolvable level, that used to be solvable, just there for fun. 
 
 
 
