@@ -9,3 +9,6 @@ The “Better” Collada exporter: https://github.com/godotengine/collada-export
 
 ## Direct texture import
 The Direct import of textures shares much off the same issues as the scene import. It is not a reliable. Especially for the repeating textures with great resolution. One can except that there exists image resolution limit, but not giving a clear message on import failure seams wrong.
+
+
+![](https://raw.githubusercontent.com/olav89/GoProg/master/doc/Texture%20import%20problem.PNG)
