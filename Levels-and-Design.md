@@ -8,7 +8,7 @@ move the crate in front of the gun to fire at it.
 
 This level introduces the player to variables
 
-##Level 3 var_3
+## Level 3 var_3
 (Level number due to change)
 
 The objective of this level is to introduce the player to boolean logic and some true and false variables. The player manipulates these further. 
