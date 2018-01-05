@@ -8,6 +8,7 @@
   - [Custom Build](https://github.com/olav89/GoProg/wiki/Custom-Godot-Build)
   - [Import difficulties](https://github.com/olav89/GoProg/wiki/Import-difficulties)
   - [Issues with Godot and VCS](https://github.com/olav89/GoProg/wiki/Godot-issues-with-VCS)
+  - [Issues with Scaling in Windows 10](https://github.com/olav89/GoProg/wiki/Scaling-in-Windows-10)
 
 - [Project Structure](https://github.com/olav89/GoProg/wiki/Project-structure)
   - [Building Levels](https://github.com/olav89/GoProg/wiki/Building-Levels)
