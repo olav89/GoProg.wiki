@@ -1,0 +1,1 @@
+When the game launches full screen on a scaled windows 10 the default windows scaling does not work. One has to specify in the godot-executables preferences to let godot handle the scaling.
