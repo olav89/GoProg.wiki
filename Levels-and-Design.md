@@ -1,4 +1,6 @@
-# Var levels
+# Variable themed levels
+
+## Level 1 var_1
 
 ## Level 2 var_2
 (Level number due to change)
@@ -12,6 +14,8 @@ This level introduces the player to variables
 (Level number due to change)
 
 The objective of this level is to introduce the player to boolean logic and some true and false variables. The player manipulates these further. 
+
+# For-loop themed Levels
 
 ## Level6 for_1
 (lvl number due to change)
@@ -33,6 +37,11 @@ This level furthers the players introductions to for loops and integrating it wi
 The objective of this level is for the player to choose how to solve the objective of shooting the crates. The some of the crates have inverted gravity and the player must use what have been learned in the previous levels to progress. 
 
 The level gives the player a choise of how to solve it. 
+
+# Conditional logic themed levels
+
+
+# Other levels
 
 
 
