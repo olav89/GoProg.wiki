@@ -61,9 +61,3 @@ The objective of this level is to solve a puzzle using conditonal logic.
 
 This levels is quite the challange
 
-## Level 12 oth_2
-
-An unsolvable level, that used to be solvable, just there for fun. 
-
-
-
