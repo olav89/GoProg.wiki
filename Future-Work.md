@@ -10,7 +10,7 @@ As this project comes to an end the team will halt the work on this project. As 
 ## Levels and gameplay
 - Chaptering levels for each type of level (variables, conditionals, ..)
   - Separate menus
-  - Creating instruction levels that are easy and introduces new concepts
+  - Create instruction levels that are easy and introduces new concepts
   - Create more levels for each type
 - More feedback to players, clarify instructions
 - Add more rooms
