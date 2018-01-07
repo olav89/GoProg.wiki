@@ -6,6 +6,9 @@ As this project comes to an end the team will halt the work on this project. As 
 - Possibility of locking code in the editor
 - Multiplayer support
 - More player interactions with the environment outside of accessing the PC
+- Elevator
+  - Pad to select levels
+  - Animation/loading without going to level select menu
 
 ## Levels and gameplay
 - Chaptering levels for each type of level (variables, conditionals, ..)
