@@ -4,6 +4,7 @@
   - [Vision](https://github.com/olav89/GoProg/wiki/Vision)
   - [Levels and Design](https://github.com/olav89/GoProg/wiki/Levels-and-Design)
   - [Future Work](https://github.com/olav89/GoProg/wiki/Future-Work)
+  - [Credits](https://github.com/olav89/GoProg/wiki/Credits)
 
  
 - [Godot](https://github.com/olav89/GoProg/wiki/Godot)
@@ -18,4 +19,4 @@
   - [Logger](https://github.com/olav89/GoProg/wiki/Logger)
   - [Testing](https://github.com/olav89/GoProg/wiki/Testing-(GUT))
 
-- [Credits](https://github.com/olav89/GoProg/wiki/Credits)
+
