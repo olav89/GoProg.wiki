@@ -4,6 +4,8 @@ The motivation for making a custom build of Godot was to gain access to the GDSc
 # Compiling
 Our custom version of Godot (based from 2.1.4-stable) can be found [**here**](https://github.com/olav89/godot/tree/bind-parser). Download the branch **bind-parser** or clone the repository with git.
 
+**_IMPORTANT: Make sure you are on the branch bind-parser or the wrong version will be compiled._**
+
 Read and follow the documentation for compiling: 
 * [X11](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_x11.html) 
 * [Windows](http://docs.godotengine.org/en/stable/development/compiling/compiling_for_windows.html)
